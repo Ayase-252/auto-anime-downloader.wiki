@@ -68,7 +68,7 @@ its next run to fetch torrent.
 I fully understand that it is very tedious to write a JSON file like above
 manually.
 So, I introduced a management system to relieve such pain in `v0.5.0`. It is
-shipped with a simple plugin named `add` which generate an empty JSON file
+shipped with a simple plugin named `add` which generates an empty JSON file
 based your choice. All you should to do is to fill the file, and to import it
 with tools mentioned above.
 
