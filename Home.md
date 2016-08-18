@@ -6,4 +6,5 @@ The mechanism behind it is simple. It calculates the time interval between prese
 
 The project is still in early stages. Behaviors of program would change frequently.
 
-Get started tutorial is provided here. Just follow it to get acquaintance with the tiny script.
+[Get started tutorial](https://github.com/Ayase-252/auto-anime-downloader/wiki/Get-started-tutorial)
+is provided here. Just follow it to get acquaintance with the tiny script.
